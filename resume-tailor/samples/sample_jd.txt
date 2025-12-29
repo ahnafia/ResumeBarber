@@ -1,0 +1,40 @@
+Senior Backend Engineer - Cloud Platform
+
+About the Role:
+We are looking for an experienced Senior Backend Engineer to join our Cloud Platform team. You will be responsible for designing and building highly scalable, distributed systems that power our core infrastructure.
+
+Responsibilities:
+- Design and implement cloud-native microservices using Kubernetes and Docker
+- Build and maintain high-performance APIs that handle millions of requests per day
+- Develop data pipelines for real-time analytics and machine learning workflows
+- Collaborate with cross-functional teams to define technical architecture
+- Mentor junior engineers and contribute to engineering best practices
+- Optimize system performance and reduce operational costs
+- Implement monitoring, alerting, and observability solutions
+- Participate in on-call rotations and incident response
+
+Requirements:
+- 5+ years of experience in backend software development
+- Strong proficiency in Python, Go, or Java
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Deep understanding of distributed systems and microservices architecture
+- Experience with containerization (Docker, Kubernetes)
+- Familiarity with message queues (Kafka, RabbitMQ)
+- Experience with SQL and NoSQL databases
+- Strong problem-solving and communication skills
+
+Nice to Have:
+- Experience with infrastructure as code (Terraform, CloudFormation)
+- Knowledge of machine learning pipelines and data engineering
+- Contributions to open-source projects
+- Experience with observability tools (Prometheus, Grafana, Datadog)
+
+Benefits:
+- Competitive salary and equity
+- Remote-first culture
+- Health, dental, and vision insurance
+- 401(k) matching
+- Unlimited PTO
+- Learning and development budget
+
+We are an equal opportunity employer and value diversity at our company.

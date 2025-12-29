@@ -1,0 +1,90 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=0.5in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+
+% Remove page numbers
+\pagestyle{empty}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{10pt}{6pt}
+
+% Custom commands
+\newcommand{\resumeItem}[1]{\item #1}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{#3} & \textit{#4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\begin{document}
+
+% Header
+\begin{center}
+    {\Huge\textbf{John Doe}} \\[4pt]
+    \faEnvelope\ john.doe@email.com \quad
+    \faPhone\ (555) 123-4567 \quad
+    \faLinkedin\ linkedin.com/in/johndoe \quad
+    \faGithub\ github.com/johndoe
+\end{center}
+
+\section{Summary}
+Results-driven software engineer with 5 years of experience building scalable web applications and distributed systems. Passionate about clean code and mentoring junior developers.
+
+\section{Experience}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \resumeSubheading
+      {Senior Software Engineer}{Jan 2022 -- Present}
+      {TechCorp Inc.}{San Francisco, CA}
+    \begin{itemize}[leftmargin=0.15in]
+        \item Led development of a microservices architecture that reduced system latency by 40\% and improved throughput by 3x
+        \item Mentored team of 4 junior engineers, conducting weekly code reviews and establishing coding standards
+        \item Designed and implemented RESTful APIs serving 2 million daily requests with 99.9\% uptime
+        \item Optimized database queries resulting in 60\% reduction in response times for critical endpoints
+        \item Collaborated with product managers to define technical requirements for 12 major feature releases
+    \end{itemize}
+    
+    \resumeSubheading
+      {Software Engineer}{Jun 2019 -- Dec 2021}
+      {StartupXYZ}{New York, NY}
+    \begin{itemize}[leftmargin=0.15in]
+        \item Built real-time data processing pipeline handling 500,000 events per minute using Apache Kafka
+        \item Developed automated testing framework that increased code coverage from 45\% to 92\%
+        \item Implemented CI/CD pipelines reducing deployment time from 2 hours to 15 minutes
+        \item Created customer-facing dashboard used by 10,000 active users for analytics and reporting
+        \item Reduced cloud infrastructure costs by 35\% through resource optimization and auto-scaling
+    \end{itemize}
+    
+    \resumeSubheading
+      {Junior Developer}{Aug 2018 -- May 2019}
+      {WebAgency LLC}{Boston, MA}
+    \begin{itemize}[leftmargin=0.15in]
+        \item Developed responsive web applications for 8 client projects using React and Node.js
+        \item Integrated third-party APIs including Stripe, Twilio, and SendGrid for payment and communication features
+        \item Participated in agile sprints and contributed to 95\% on-time delivery of project milestones
+    \end{itemize}
+\end{itemize}
+
+\section{Education}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \resumeSubheading
+      {Bachelor of Science in Computer Science}{2014 -- 2018}
+      {State University}{GPA: 3.7/4.0}
+\end{itemize}
+
+\section{Skills}
+
+\textbf{Languages:} Python, JavaScript, TypeScript, Java, Go, SQL \\
+\textbf{Frameworks:} React, Node.js, Django, FastAPI, Spring Boot \\
+\textbf{Tools:} Docker, Kubernetes, AWS, GCP, PostgreSQL, MongoDB, Redis, Kafka \\
+\textbf{Practices:} Agile, CI/CD, TDD, Microservices, RESTful APIs
+
+\end{document}
